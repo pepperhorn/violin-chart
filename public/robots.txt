@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://violin.creativeranges.org/sitemap.xml
